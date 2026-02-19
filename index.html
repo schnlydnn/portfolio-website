@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Schenly Dianne Jamito - IT Student Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Schenly Dianne Jamito — Information Technology student focused on web development and software engineering.">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+    <div class="container">
+        <div>
+            <h1 class="logo">Schenly Dianne Jamito</h1>
+            <p class="subtitle">BS Information Technology Student | 2A</p>
+        </div>
+
+        <nav aria-label="Main Navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero" aria-labelledby="home-heading">
+        <div class="hero-content">
+            <img src="https://i.imgur.com/jzhBu9d.jpeg" class="profile-img" alt="Profile photo of Schenly Dianne Jamito" onerror="this.onerror=null;this.src='https://via.placeholder.com/200?text=Profile'">
+            <div class="hero-text">
+                <h2 id="home-heading">Hello, I'm <span>Schenly Dianne Jamito</span></h2>
+                <p>I'm 20 years old</p>
+                <p>I live in Alawihao,Daet Camarines Norte</p>
+                <p>A passionate Information Technology student.</p>
+                <a href="#projects" class="btn">View My Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="section-title">About Me</h2>
+        <div class="card">
+            <p>
+                I am an IT student passionate about software development,
+                database systems, and modern web technologies.
+                My goal is to become a full-stack developer capable of
+                building scalable and user-friendly systems.
+            </p>
+
+            <a href="https://www.linkedin.com/in/dianneeeee" target="_blank" rel="noopener noreferrer" class="btn-outline" aria-label="Visit Schenly Dianne Jamito LinkedIn profile (opens in new window)">
+                View LinkedIn Profile
+            </a>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section bg-light" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Java</div>
+            <div class="card">MySQL</div>
+            <div class="card">Git &amp; GitHub</div>
+        
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section-title">My Projects</h2>
+        <div id="github-projects" class="projects-grid" role="region" aria-live="polite"></div>
+    </section>
+
+    <!-- WEATHER API -->
+    <section class="section bg-light" aria-labelledby="weather-heading">
+        <h2 id="weather-heading" class="section-title">Current Weather (API)</h2>
+        <div class="card">
+            <p id="weather">Loading weather...</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="section-title">Contact Me</h2>
+
+        <div class="form-wrapper">
+            <div class="form-card">
+                <h3>Send a Message</h3>
+                <form id="contactForm">
+                    <label class="sr-only" for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Full Name" required>
+
+                    <label class="sr-only" for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Email Address" required>
+
+                    <label class="sr-only" for="message">Your Message</label>
+                    <textarea id="message" placeholder="Your Message" required></textarea>
+
+                    <button type="submit" class="btn">Send Message</button>
+                    <p id="contactStatus" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="form-card">
+                <h3>Project Inquiry</h3>
+                <form id="inquiryForm">
+                    <label class="sr-only" for="clientName">Your Name</label>
+                    <input type="text" id="clientName" placeholder="Your Name" required>
+
+                    <label class="sr-only" for="projectType">Project Type</label>
+                    <input type="text" id="projectType" placeholder="Project Type" required>
+
+                    <button type="submit" class="btn">Submit Inquiry</button>
+                    <p id="inquiryStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Schenly Dianne Jamito | IT Student Portfolio</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
